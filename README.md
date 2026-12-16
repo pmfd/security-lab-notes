@@ -5,8 +5,8 @@ Hands-on labs documenting practical security skills, building on my MS in IT Aud
 ## Labs
 | # | Lab | Skills | Status |
 |---|---|---|---|
-| 1 | Phishing email analysis | Header inspection, URL/domain checks, SPF/DKIM/DMARC | Planned |
-| 2 | MFA rollout planning | Identity, conditional access, user friction trade-offs | Planned |
+| 1 | [Phishing email analysis](lab-01-phishing-analysis.md) | Header inspection, URL/domain checks, SPF/DKIM/DMARC | Done |
+| 2 | [MFA rollout planning](lab-02-mfa-rollout.md) | Identity, conditional access, user friction trade-offs | Done |
 | 3 | Log review basics | Windows Event Logs, failed logon patterns | Planned |
 | 4 | Password & account hygiene audit | Policy review, breach exposure checks | Planned |
 
